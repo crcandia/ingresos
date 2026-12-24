@@ -4,8 +4,8 @@
     "sha256": "21bd885863a73d148e5df0e41ae27cc614aba7c701027c5ea841acb47071341e"
   },
   "Ingresos_Chile_ESI2025.html": {
-    "bytes": 4902576,
-    "sha256": "4ee2cb9f7c564768d63a2e69428655458bc0f788dfdad8a98465e4f106a086b9"
+    "bytes": 4902572,
+    "sha256": "0dd7aa67ba9ad9ef137b59a0debd8f8b505421be24a0aabe81854731b2611cee"
   },
   "PUBLICACION.md": {
     "bytes": 2431,
@@ -52,8 +52,8 @@
     "sha256": "600dfa5c412a6f381ee5e16f5530d4b47b426c043eb54c6002efc5d6eb95b240"
   },
   "codigo/seo_web.py": {
-    "bytes": 12332,
-    "sha256": "52f1174124152855b375f63b6ff31d2c60500592ad1635ba34b79690c74fe099"
+    "bytes": 12639,
+    "sha256": "93c9ceca853ad06de5b6eb51d8ef54bcf337e91b7d188c4a0b7f6f920eb89452"
   },
   "construir_dashboard.py": {
     "bytes": 3467,
@@ -136,8 +136,8 @@
     "sha256": "969d2128960fbd2a7f96c52dfcd2a281a82bf8e7bee69460cc77f10086d2aac6"
   },
   "interfaz/dashboard.html": {
-    "bytes": 16107,
-    "sha256": "6399ee2c2044bed8d841c1d87b17570fc449819b76458ca19bcf877cc45eefa2"
+    "bytes": 16103,
+    "sha256": "0ff76cc72955b9484131252bed4f2db613ae5d49a4383638653fc6fb33925e07"
   },
   "interfaz/dashboard.js": {
     "bytes": 39467,
@@ -164,8 +164,8 @@
     "sha256": "d4d01f1979ccb5ed3aecbd6cc2c4b133cc878d3fa6147003dff56f3621155415"
   },
   "qa/check_analytics.cjs": {
-    "bytes": 3493,
-    "sha256": "813525da004f9c2bee7902c03959c895d5f46b31d0d8428b1f18b5888c1756a9"
+    "bytes": 3489,
+    "sha256": "b8b2b570d8068fae3098987958a8bc8237c2291600b0d0d8aa563ecd66c25f2d"
   },
   "qa/check_relato.cjs": {
     "bytes": 12845,
@@ -280,8 +280,8 @@
     "sha256": "0db1bb3d26686fbe25b206c2866f6e22216e8563eb9919f96886fe0ec95fc776"
   },
   "site/index.html": {
-    "bytes": 4910526,
-    "sha256": "03b740e5ff318dd629de09e9fde69cdb9bebb0e7fdf3b525ab5f203c6b51a369"
+    "bytes": 4910771,
+    "sha256": "714e2ddb1f6c5585986655abd49bf5fe15798a214c37fd00f7e3f688b392e334"
   },
   "site/robots.txt": {
     "bytes": 76,
