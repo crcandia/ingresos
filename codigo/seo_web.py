@@ -67,7 +67,7 @@ def preparar_web(root: Path, html: str, data: dict) -> str:
     link('icon', canonical + 'favicon-32.png', ' type="image/png" sizes="32x32"')
     link('apple-touch-icon', canonical + 'apple-touch-icon.png', ' sizes="180x180"')
 
-    person_id, site_id = canonical + '#autor', canonical + '#sitio'
+    person_id, site_id = 'https://crcandia.com/#cristian-candia', canonical + '#sitio'
     page_id, dataset_id = canonical + '#pagina', canonical + '#datos'
     dataset_description = (
         'Estadísticas agregadas de ingreso neto mensual de la ocupación principal en Chile, '
@@ -79,7 +79,10 @@ def preparar_web(root: Path, html: str, data: dict) -> str:
     )
     graph = [
         {'@type': 'Person', '@id': person_id, 'name': config['author'],
-         'url': 'https://www.crcandia.com/', 'sameAs': ['https://github.com/crcandia'],
+         'url': 'https://crcandia.com/',
+         'alternateName': ['Cristian Candia Vallejos', 'Cristian Esteban Candia Vallejos', 'Cristian Candia-Castro Vallejos', 'Cristian Candia-Castro', 'Cristian Candia Castro', 'Cristián Candia', 'Dr. Cristian Candia'],
+         'honorificPrefix': 'Dr.', 'honorificSuffix': 'PhD',
+         'sameAs': ['https://github.com/crcandia'],
          'affiliation': {'@type': 'Organization', 'name': 'CRiSS-LAB', 'url': 'https://criss-lab.com/'}},
         {'@type': 'WebSite', '@id': site_id, 'url': canonical, 'name': config['siteName'],
          'alternateName': 'Ingresos en Chile',
